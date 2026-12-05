@@ -17,8 +17,8 @@ jobs:
   build_msrv:
     runs-on: ubuntu-latest
     steps:
-      - run: rustup toolchain install 1.68.0
-      - run: rustup override set 1.68.0
+      - run: rustup toolchain install 1.88.0
+      - run: rustup override set 1.88.0
       - uses: actions/checkout@v1
       - name: Build
         run: cargo build --verbose
